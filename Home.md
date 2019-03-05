@@ -50,6 +50,7 @@ The configuration file `questers.config` contains the game logic. The file may c
 * `1|1|D|2`
 * `1|2|T|Go to the bathroom`
 * `1|2|D|3`
+
 Here Scene 1 is the bedroom, Scene 2 the kitchen and Scene 3 the bathroom. The game will display:
 ```
 You are standing in the bedroom.
