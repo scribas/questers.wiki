@@ -10,7 +10,7 @@ Questers is a very simple text-based gaming engine, written in Python 3. It cons
 
 My 12-year old and 10-year old sons wanted to learn to code, to write their own game. They were not quite ready yet, to learn Python. So, as an interim measure, I wrote a simple text-based gaming engine, which they in turn can configure. They chose to call it Quester. It brings them much joy, to configure the `questers.config` file and see the gaming logic change upon execution.
 
-## Installation
+## Installing
 
 Download the 2 files:
 * `questers.config`
@@ -29,7 +29,7 @@ To launch the Questers applicaton, either double-click on the `questers.py` file
 
 This will launch the application, which will read in the `questers.config` file and execute the game logic.
 
-## Uninstall
+## Uninstalling
 
 Simply delete the 2 files and the folder you created. You can also uninstall Python, if you really want to. Although, Python is typically too useful for that!
 
@@ -51,7 +51,7 @@ The configuration file `questers.config` contains the game logic. The file may c
 * `1|2|T|Go to the bathroom`
 * `1|2|D|3`
 
-Here Scene 1 is the bedroom, Scene 2 the kitchen and Scene 3 the bathroom. The game will display:
+Here, `Scene 1` is the bedroom, `Scene 2` the kitchen and `Scene 3` the bathroom. The game will display:
 ```
 You are standing in the bedroom.
 
