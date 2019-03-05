@@ -15,8 +15,10 @@ My 12-year old and 10-year old sons wanted to learn to code, to write their own 
 Download the 2 files:
 * `questers.config`
 * `questers.py`
+
 The easiest way to get hold of them, is to visit the github project page:
 * `https://github.com/scribas/questers`
+
 On the right-hand side is a green `Clone or Download` button. If you click on it, a `Download ZIP` option appears. Choose this and unzip the file into the same folder you create on your harddrive. 
 
 To run the python files, please download the 64-bit Python 3 package at:
