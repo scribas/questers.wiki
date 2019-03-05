@@ -2,7 +2,7 @@ Welcome to the Questers wiki!
 
 ## Introduction
 
-Questers is a very simple text-based gaming engine, written in Python 3 and still heavily evolving. It consists of 2 files:
+Questers is a very simple text-based gaming engine, written in Python 3 and still heavily evolving. It currently consists of 2 files:
 * `questers.config` - contains the logic of the game that you can configure.
 * `questers.py` - interprets the logic configured within the `questers.config` file.
 
