@@ -31,7 +31,7 @@ This will launch the application, which will read in the `questers.config` file 
 
 ## Configuration
 
-The configuration file contains the game logic. The file may contain any number of empty rows or informational text, which will be ignored. Rows containing logic must contain exactly 4 parameters, separated by pipe symbols:
+The configuration file `questers.config` contains the game logic. The file may contain any number of empty rows or informational text, which will be ignored. Rows containing logic must contain exactly 4 parameters, separated by pipe symbols:
 * `SCENE ID` - This is a scene number that  
 * `SELECTION` 
 * `TEXT OR DESTINATION (T or D)` 
