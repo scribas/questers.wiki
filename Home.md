@@ -63,4 +63,11 @@ What would you like to do?
 
 Please make your selection:
 ```
+If a player types in a `1` or `2`, the game will swap to the kitchen or bathroom, respectively. You would have to configure these in a similar fashion.
 
+## Future plans
+
+We are planning to add the following features in the near future:
+* The player is able to pick up objects in various scenes.
+* The player can use objects from his inventory to achieve new goals.
+* Possibly add an image for each scene.
