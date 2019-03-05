@@ -46,7 +46,7 @@ The configuration file `questers.config` contains the game logic. The file may c
 * `TEXT OR DESTINATION (T or D)` - A selection will typically be specified on 2 rows. One row will specify the text that is displayed, while the other specifies the destination scene number that a player will move to, if he chooses that option.
 * `TARGET INFO` - The text or destination for the particular selection option.
 
-###Example: 
+### Example: 
 * `1|0|T|You are standing in the bedroom`
 * `1|1|T|Go to the kitchen`
 * `1|1|D|2`
