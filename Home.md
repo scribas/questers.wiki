@@ -8,7 +8,7 @@ Questers is a very simple text-based gaming engine, written in Python 3 and stil
 
 ## History
 
-My 12-year old and 10-year old sons wanted to learn to code, to write their own game. They were not quite ready yet, to learn Python. So, as an interim measure, I wrote a simple text-based gaming engine, which they in turn can configure. They chose to call it Quester. It brings them much joy, to configure the `questers.config` file and see the gaming logic change upon execution. This is also a great opportunity to introduce them to the concepts of Git version control and how the open source community uses Github to collaborate on projects.
+My 12-year old and 10-year old sons wanted to learn to code, to write their own game. They were not quite ready yet, to learn Python. So, as an interim measure, I wrote a simple text-based gaming engine, which they in turn can configure. They chose to call it Questers. It brings them much joy, to configure the `questers.config` file and see the gaming logic change upon execution. This is also a great opportunity to introduce them to the concepts of Git version control and how the open source community uses Github to collaborate on projects.
 
 ## Installing
 
