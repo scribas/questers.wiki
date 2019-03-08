@@ -17,7 +17,7 @@ Download the 2 files:
 * `questers.py`
 
 The easiest way to get hold of them, is to visit the github project page:
-* `https://github.com/scribas/questers`
+* [Questers Project Page](https://github.com/scribas/questers)
 
 On the right-hand side is a green `Clone or Download` button. If you click on it, a `Download ZIP` option appears. Choose this and unzip the file into some folder you create on your harddrive. Please note that it is very important, that both `questers.config` and `questers.py` end up in the same folder, otherwise `questers.py` will not be able to find the config file. 
 
